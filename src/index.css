@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#noteBox::-webkit-scrollbar {
+    display: none;
+}
+
+#noteBox {
+    scrollbar-width: none;
+}
